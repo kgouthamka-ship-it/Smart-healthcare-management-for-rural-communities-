@@ -1,0 +1,25 @@
+# Dependencies and generated files
+node_modules/
+dist/
+coverage/
+.cache/
+.scannerwork/
+*.tsbuildinfo
+*.log
+__pycache__/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# Local configuration and secrets
+.env
+.env.*
+*.env.local
+*.env.production
+!.env.example
+*.pem
+*.key
+
+# Private runtime uploads
+uploads/

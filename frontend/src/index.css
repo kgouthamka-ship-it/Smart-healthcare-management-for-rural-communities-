@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-inter: "Inter", "sans-serif";
+  --font-outfit: "Outfit", "sans-serif";
+  
+  --color-brand-50: #eff6ff;
+  --color-brand-100: #dbeafe;
+  --color-brand-200: #bfdbfe;
+  --color-brand-300: #93c5fd;
+  --color-brand-400: #60a5fa;
+  --color-brand-500: #3b82f6;
+  --color-brand-600: #2563eb;
+  --color-brand-700: #1d4ed8;
+  --color-brand-800: #1e40af;
+  --color-brand-900: #1e3a8a;
+  --color-brand-950: #172554;
+
+  --color-risk-low-bg: #dcfce7;
+  --color-risk-low-text: #166534;
+  --color-risk-low-border: #bbf7d0;
+
+  --color-risk-mod-bg: #fef9c3;
+  --color-risk-mod-text: #854d0e;
+  --color-risk-mod-border: #fef08a;
+
+  --color-risk-high-bg: #ffedd5;
+  --color-risk-high-text: #9a3412;
+  --color-risk-high-border: #fed7aa;
+
+  --color-risk-crit-bg: #fee2e2;
+  --color-risk-crit-text: #991b1b;
+  --color-risk-crit-border: #fecaca;
+}
+
+/* Custom styles for glassmorphism and modern UI elements */
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-sm;
+  }
+  
+  .glass-dark {
+    @apply bg-slate-900/70 backdrop-blur-md border border-slate-700/50 shadow-lg;
+  }
+  
+  .card-premium {
+    @apply bg-white rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-slate-100 transition-all duration-300 hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)];
+  }
+}
